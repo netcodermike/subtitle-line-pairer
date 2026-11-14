@@ -1,0 +1,15 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "paired": 2,
+    "unmatchedReference": [
+      3
+    ],
+    "unmatchedCandidate": [
+      3
+    ]
+  }
+}
